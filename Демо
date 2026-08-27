@@ -1,0 +1,136 @@
+\version "2.24.0"
+
+\header {
+  title = "Проклятие Дифда"
+  subtitle = "Фортепианная партия + вокал"
+  composer = "Адина"
+}
+
+global = {
+  \key a \minor
+  \time 4/4
+  \tempo 4 = 72
+}
+
+right = \relative c' {
+  \global
+
+  % Вступление
+  e4 c e c |
+  f c a c |
+  g e c e |
+  d b d e |
+
+  % Куплет 1
+  a4 c8 e d4 c |
+  a4 c8 d e4 d |
+  c4 d8 e e4 d |
+  c4 b a2 |
+
+  a4 c8 d e4 d |
+  c4 d8 e d4 c |
+  a4 c8 d e4 d |
+  c4 b a2 |
+
+  % Предприпев
+  e8 e f e d c d e |
+  e8 f g e d c b a |
+  e'8 f e d c b a g |
+  a1 |
+
+  % Припев
+  a8 c e g e d c b |
+  e8 f e d c a c4 |
+  a8 c e g a g e4 |
+  e8 f e d c b a4 |
+
+  a8 c e g a g e d |
+  e8 g a g e2 |
+  e8 f g a g e d4 |
+  a'1 |
+
+  % Куплет 2
+  a,8 c d e d c b a |
+  c8 d e f e d e g |
+  e8 f g e d c b a |
+  c8 b a g a2 |
+
+  % Бридж
+  e'8 f g a g e d4 |
+  e8 g a b a g e d |
+  c8 e f e d e g4 |
+  e8 d c b a2 |
+
+  % Финал
+  a8 c e d c b a4 |
+  c8 d e f e d c a |
+  e'8 g a b a g e4 |
+  e8 f e d c b a2 |
+  a1
+}
+
+left = \relative c {
+  \global
+
+  % Вступление
+  a2 e |
+  f c |
+  c g |
+  g d |
+
+  % Куплет 1
+  a2 e |
+  a2 e |
+  f2 c |
+  e2 b |
+
+  c2 g |
+  g2 d |
+  a2 e |
+  e2 b |
+
+  % Предприпев
+  f2 c |
+  g2 d |
+  e2 b |
+  a1 |
+
+  % Припев
+  a2 e |
+  f2 c |
+  c2 g |
+  g2 d |
+
+  a2 e |
+  f2 c |
+  d2 a |
+  e1 |
+
+  % Куплет 2
+  c2 g |
+  g2 d |
+  a2 e |
+  f2 c |
+
+  % Бридж
+  c2 g |
+  g2 d |
+  a2 e |
+  f2 c |
+
+  % Финал
+  a2 e |
+  f2 c |
+  e2 b |
+  a1 |
+  a1
+}
+
+lyrics = \lyricmode {
+
+  % Вступление — пропускаем 4 такта
+  \skip 1*16
+
+  % КУПЛЕТ 1
+  Тём -- ная мгла
+  о
